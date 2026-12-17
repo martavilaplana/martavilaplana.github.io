@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marta Vilaplana · Edición de vídeo y diseño digital</title>
+  <meta name="description" content="Portfolio de Marta Vilaplana: edición de vídeo, diseño digital para redes sociales, motion graphics, ads, mailing, UX/UI, fotografía y docencia audiovisual. Barcelona.">
+  <link rel="icon" href="img/logo/MV_logo_fondo_claro.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Figtree:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/colores.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="header">
+    <nav class="pill" aria-label="Principal">
+      <a class="brand" href="index.html" aria-label="Marta Vilaplana, inicio">
+        <img src="img/logo/MV_logo_negativo.svg" alt="" width="52" height="35">
+      </a>
+      <ul class="pill__list" id="nav-list"></ul>
+      <div class="lang" role="group" data-i18n-label="lang_group">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="ca" aria-pressed="false">CA</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list" data-i18n-label="menu">
+        <span data-i18n="menu_label">Menú</span>
+        <span class="menu-btn__bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="hero__text">
+        <p class="hero__hello" data-i18n="hello">Hola, soy</p>
+        <h1 class="hero__name">Marta Vilaplana</h1>
+        <p class="hero__intro" data-i18n="hero_intro">Creo contenido digital: vídeo, diseño, motion graphics, ads y mailing. Tengo más de 7 años de experiencia en agencias creativas y en cliente y he formado y dirigido equipos de videoproducción en Promoció Econòmica de Sabadell.</p>
+        <div class="hero__actions">
+          <a class="btn btn--dark" href="#especialidades" data-i18n="cta_projects">Ver mi trabajo</a>
+          <a class="btn btn--line" href="mailto:martavilaplanagimeno@gmail.com" data-i18n="cta_contact">Escríbeme</a>
+        </div>
+      </div>
+      <div class="hero__stage">
+        <div class="hero__arch" aria-hidden="true"></div>
+        <img class="hero__photo" src="img/marta-recorte-1000.webp" srcset="img/marta-recorte-560.webp 560w, img/marta-recorte-1000.webp 1000w" sizes="(min-width: 900px) 460px, 80vw" width="1000" height="1361" alt="Retrato de Marta Vilaplana" data-i18n-alt="photo_alt">
+      </div>
+    </section>
+
+    <div class="band" aria-hidden="true"><div class="band__track" id="band"></div></div>
+
+    <section id="especialidades" class="areas" aria-labelledby="areas-titulo">
+      <h2 id="areas-titulo" class="visually-hidden" data-i18n="areas_title">Especialidades</h2>
+      <ul class="cats" id="cats"></ul>
+    </section>
+
+    <section class="reel" aria-labelledby="reel-titulo">
+      <h2 id="reel-titulo" class="visually-hidden">Showreel</h2>
+      <div class="reel__box">
+        <svg class="reel__play" viewBox="0 0 200 200" aria-hidden="true"><path d="M70,48 L70,152 L158,100 Z"/></svg>
+        <p class="reel__label" data-i18n="reel_soon">Showreel · Próximamente</p>
+      </div>
+    </section>
+
+    <section id="docencia" class="teaching" aria-labelledby="docencia-titulo">
+      <div class="teaching__text">
+        <h2 id="docencia-titulo" data-i18n="teach_title">Docencia y dirección de equipos</h2>
+        <p data-i18n="teach_p1">He sido docente de Videoproducción y Cultura Audiovisual en Promoció Econòmica de Sabadell, donde enseñaba diseño gráfico, cámara, montaje y edición, e imagen y sonido.</p>
+        <p data-i18n="teach_p2">Dirigí y supervisé a un equipo de 8 personas en encargos reales para el Ajuntament de Sabadell. Planificación, guion, grabación y edición: todo lo hacíamos nosotros.</p>
+        <a class="btn btn--dark" href="html/edicion-video.html#nova-media" data-i18n="teach_cta">Cómo trabajamos</a>
+      </div>
+      <figure class="teaching__photo">
+        <img src="img/docencia-1200.webp" srcset="img/docencia-640.webp 640w, img/docencia-1200.webp 1200w" sizes="(min-width: 900px) 50vw, 100vw" width="1200" height="900" loading="lazy" alt="El equipo durante un rodaje en un auditorio, con pértiga, gimbal y claqueta" data-i18n-alt="teach_alt">
+      </figure>
+    </section>
+
+    <section class="clients" aria-labelledby="clientes-titulo">
+      <h2 id="clientes-titulo" data-i18n="clients_title">He trabajado para</h2>
+      <p class="clients__intro" data-i18n="clients_intro">Estas son algunas de las empresas con las que he tenido la oportunidad de colaborar.</p>
+      <div class="carousel">
+        <button class="carousel__btn" type="button" data-dir="-1" data-i18n-label="prev">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <ul class="carousel__track" id="clients" tabindex="0" data-i18n-label="clients_title"></ul>
+        <button class="carousel__btn" type="button" data-dir="1" data-i18n-label="next">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </section>
+    <section class="testi" aria-labelledby="testi-titulo">
+      <div class="testi__inner">
+        <h2 id="testi-titulo" data-i18n="testi_title">Lo que dicen de mí</h2>
+        <div class="testi__slider">
+          <button type="button" class="testi__arrow testi__prev" data-i18n-label="prev_t" aria-label="Anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <ul class="testi__list" id="testi-list"></ul>
+          <button type="button" class="testi__arrow testi__next" data-i18n-label="next_t" aria-label="Siguientes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <img class="footer__logo" src="img/logo/MV_logo_negativo.svg" alt="" width="64" height="43">
+        <p class="footer__name">Marta Vilaplana</p>
+      </div>
+      <ul class="footer__col">
+        <li><a href="index.html" data-i18n="f_home">Inicio</a></li>
+        <li><a href="mailto:martavilaplanagimeno@gmail.com" data-i18n="f_contact">Contacto</a></li>
+      </ul>
+      <ul class="footer__col" id="footer-cats"></ul>
+      <div class="footer__contact">
+        <p data-i18n="f_place">Barcelona, España.</p>
+        <div class="footer__icons">
+          <a href="mailto:martavilaplanagimeno@gmail.com" aria-label="Email: martavilaplanagimeno@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+          <a href="https://www.linkedin.com/in/marta-vilaplana/" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__legal">© <span id="year">2026</span> Marta Vilaplana. <span data-i18n="rights">Todos los derechos reservados.</span></p>
+  </footer>
+
+  <script src="js/en.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diseño digital · Marta Vilaplana</title>
+  <meta name="description" content="Diseño digital de Marta Vilaplana: redes sociales, ads, banners web, infografías y cartelería para San Saru, Smoking, Vitis, Suez, Nueces de California y el Ajuntament de Sabadell.">
+  <link rel="icon" href="../img/logo/MV_logo_fondo_claro.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Figtree:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../css/colores.css">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body data-base="../" data-page="diseno-digital" data-title="d_title">
+  <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="header">
+    <nav class="pill" aria-label="Principal">
+      <a class="brand" href="../index.html" aria-label="Marta Vilaplana, inicio">
+        <img src="../img/logo/MV_logo_negativo.svg" alt="" width="52" height="35">
+      </a>
+      <ul class="pill__list" id="nav-list"></ul>
+      <div class="lang" role="group" data-i18n-label="lang_group">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="ca" aria-pressed="false">CA</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list" data-i18n-label="menu">
+        <span data-i18n="menu_label">Menú</span>
+        <span class="menu-btn__bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="phero">
+      <div class="phero__text">
+        <a class="phero__back" href="../index.html" data-i18n="d_back">Volver al inicio</a>
+        <h1 data-i18n="d_h1">Diseño digital</h1>
+        <p data-i18n="d_intro">Piezas para redes sociales, ads, banners web, infografías y cartelería.</p>
+      </div>
+      <div class="phero__art" aria-hidden="true" style="--fg0: var(--t-naranja-i);">
+        <svg viewBox="0 0 200 200"><g class="phero__icon" id="page-icon"></g></svg>
+        <img class="phero__piece phero__piece--1" src="../img/diseno/san-saru-ads-1.webp" alt="" width="619" height="1100">
+        <img class="phero__piece phero__piece--2" src="../img/diseno/vitis-1.webp" alt="" width="1080" height="1080">
+        <img class="phero__piece phero__piece--3" src="../img/diseno/vapor-dipticos-5.webp" alt="" width="641" height="910">
+      </div>
+    </section>
+
+    <section class="work" aria-labelledby="work-titulo">
+      <h2 id="work-titulo" class="visually-hidden" data-i18n="d_h1">Diseño digital</h2>
+      <div class="filters" id="filters" role="group" data-i18n-label="d_filter"></div>
+      <ul class="projects" id="projects"></ul>
+    </section>
+  </main>
+
+  <dialog class="case" id="case" aria-labelledby="case-title">
+    <div class="case__body">
+      <button type="button" class="case__close" aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <p class="case__meta"></p>
+      <h2 class="case__title" id="case-title"></h2>
+      <p class="case__text"></p>
+      <ul class="case__gallery"></ul>
+    </div>
+  </dialog>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <img class="footer__logo" src="../img/logo/MV_logo_negativo.svg" alt="" width="64" height="43">
+        <p class="footer__name">Marta Vilaplana</p>
+      </div>
+      <ul class="footer__col">
+        <li><a href="../index.html" data-i18n="f_home">Inicio</a></li>
+        <li><a href="mailto:martavilaplanagimeno@gmail.com" data-i18n="f_contact">Contacto</a></li>
+      </ul>
+      <ul class="footer__col" id="footer-cats"></ul>
+      <div class="footer__contact">
+        <p data-i18n="f_place">Barcelona, España.</p>
+        <div class="footer__icons">
+          <a href="mailto:martavilaplanagimeno@gmail.com" aria-label="Email: martavilaplanagimeno@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+          <a href="https://www.linkedin.com/in/marta-vilaplana/" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__legal">© <span id="year">2026</span> Marta Vilaplana. <span data-i18n="rights">Todos los derechos reservados.</span></p>
+  </footer>
+
+  <script src="../js/en.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/diseno.js"></script>
+</body>
+</html>

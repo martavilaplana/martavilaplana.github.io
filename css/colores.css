@@ -1,0 +1,29 @@
+/* Paleta Marta Vilaplana — variables para la web */
+:root {
+  --crema: #F7F1E8;
+  --arena: #E9DCC9;
+  --caramelo: #A87B5C;
+  --caramelo-tostado: #8C5E42; /* V del logo sobre fondos claros */
+  --caramelo-claro: #C29878;   /* V del logo en negativo */
+  --cacao: #6B4B38;
+  --espresso: #3A2A21;
+  --melocoton: #F6B39A;
+  --lavanda: #CBBDF2;
+  --pistacho: #BFE0B0;
+  --mantequilla: #F7DC85;
+  --cielo: #AED6F0;
+  --rosa: #F4B8CC;
+  --coral-texto: #9E3F25;
+  --lavanda-texto: #5B44A8;
+  --pistacho-texto: #3D6B2E;
+  --cielo-texto: #22608A;
+  --rosa-texto: #9C3360;
+
+  /* Roles */
+  --fondo: var(--crema);
+  --fondo-2: var(--arena);
+  --texto: var(--espresso);
+  --texto-2: var(--cacao);
+  --enlace: var(--coral-texto);
+  --foco: var(--espresso);
+}
