@@ -86,7 +86,7 @@ const CLIENTS = [
   ['affinity', 'Affinity'], ['sanytol', 'Sanytol'], ['suez', 'Suez'], ['esteve', 'Esteve'], ['cinesa', 'Cinesa'],
   ['granini', 'Granini'], ['vitis', 'Vitis'], ['nueces-de-california', 'Nueces de California'], ['celsa', 'Celsa'],
   ['cie', 'CIE Automotive'], ['smoking', 'Smoking'], ['aquilea', 'Aquilea'], ['nutira', 'Nutira'],
-  ['dogfy', 'Dogfy'], ['agbar', 'Agbar'], ['policlinica-ibiza', 'Policlínica Ibiza'], ['inshot', 'InShot']
+  ['agbar', 'Agbar'], ['policlinica-ibiza', 'Policlínica Ibiza'], ['inshot', 'InShot']
 ];
 const EXT = ['svg', 'webp', 'png', 'jpg'];
 
